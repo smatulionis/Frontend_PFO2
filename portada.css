@@ -1,0 +1,326 @@
+/* ============================================
+   Portada - Prompt Engineering en Agentes de IA
+   ============================================ */
+
+:root {
+  --color-primary: #0f172a;
+  --color-accent: #06b6d4;
+  --color-secondary: #3b82f6;
+  --color-accent-glow: rgba(6, 182, 212, 0.35);
+  --color-text: #cbd5e1;
+  --color-text-muted: #64748b;
+  --font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius-lg: 16px;
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--color-primary);
+  color: var(--color-text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Layout ---------- */
+.portada {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.portada__bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.portada__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(6, 182, 212, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(6, 182, 212, 0.04) 1px, transparent 1px);
+  background-size: 50px 50px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+}
+
+.portada__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+}
+
+.portada__glow--1 {
+  width: 500px;
+  height: 500px;
+  background: var(--color-accent);
+  top: -15%;
+  right: -10%;
+}
+
+.portada__glow--2 {
+  width: 400px;
+  height: 400px;
+  background: var(--color-secondary);
+  bottom: -10%;
+  left: -10%;
+}
+
+.portada__header,
+.portada__main,
+.portada__footer {
+  position: relative;
+  z-index: 1;
+}
+
+.portada__header {
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.portada__institution {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.03em;
+}
+
+.portada__main {
+  flex: 1;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+  width: 100%;
+  text-align: center;
+}
+
+.portada__badge {
+  display: inline-block;
+  padding: 0.35rem 1rem;
+  background: rgba(6, 182, 212, 0.12);
+  border: 1px solid rgba(6, 182, 212, 0.25);
+  border-radius: 999px;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.portada__title {
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-weight: 800;
+  color: #f1f5f9;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.portada__title-accent {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.portada__subtitle {
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  color: var(--color-text-muted);
+  max-width: 640px;
+  margin: 0 auto 2rem;
+}
+
+.portada__objective {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+  text-align: left;
+}
+
+.portada__objective-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}
+
+.portada__objective p {
+  font-size: 0.95rem;
+  color: #94a3b8;
+}
+
+.portada__objective strong {
+  color: #e2e8f0;
+}
+
+/* ---------- Access cards ---------- */
+.portada__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+}
+
+.portada__card {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  grid-template-rows: auto auto;
+  gap: 0.25rem 1rem;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  transition: transform var(--transition), border-color var(--transition), background var(--transition), box-shadow var(--transition);
+}
+
+.portada__card:hover,
+.portada__card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(6, 182, 212, 0.4);
+  background: rgba(6, 182, 212, 0.06);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+  outline: none;
+}
+
+.portada__card-number {
+  grid-row: 1 / 3;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: rgba(6, 182, 212, 0.4);
+  font-variant-numeric: tabular-nums;
+}
+
+.portada__card-icon {
+  grid-row: 1 / 3;
+  width: 40px;
+  height: 40px;
+  color: var(--color-accent);
+}
+
+.portada__card-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.portada__card-label {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.portada__card-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.portada__tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.portada__card-desc {
+  grid-column: 3;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.portada__card-desc strong {
+  color: #94a3b8;
+}
+
+.portada__card-arrow {
+  grid-row: 1 / 3;
+  font-size: 1.25rem;
+  color: var(--color-accent);
+  transition: transform var(--transition);
+}
+
+.portada__card:hover .portada__card-arrow {
+  transform: translateX(4px);
+}
+
+/* ---------- Footer ---------- */
+.portada__footer {
+  padding: 1.5rem 2rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.portada__footer p {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.portada__footer-link {
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  transition: opacity var(--transition);
+}
+
+.portada__footer-link:hover {
+  opacity: 0.8;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .portada__card {
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto auto;
+  }
+
+  .portada__card-number {
+    grid-row: 1;
+  }
+
+  .portada__card-icon {
+    display: none;
+  }
+
+  .portada__card-label {
+    grid-column: 2;
+  }
+
+  .portada__card-meta {
+    grid-column: 2;
+  }
+
+  .portada__card-desc {
+    grid-column: 1 / 3;
+  }
+
+  .portada__card-arrow {
+    grid-row: 1;
+    grid-column: 3;
+  }
+}

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt utilizado | Prompt Engineering en Agentes de IA</title>
+  <link rel="stylesheet" href="portada.css">
+  <link rel="stylesheet" href="prompt.css">
+</head>
+<body>
+
+  <div class="prompt-page">
+    <header class="prompt-page__header">
+      <a href="index.html" class="prompt-page__back">← Volver a la portada</a>
+      <h1 class="prompt-page__title">Prompt utilizado</h1>
+      <p class="prompt-page__desc">
+        Texto plano del prompt de alta precisión diseñado según lineamientos oficiales
+        para la generación autónoma de una Landing Page.
+      </p>
+    </header>
+
+    <main class="prompt-page__main">
+      <pre class="prompt-page__text" id="promptText">Actúa como un desarrollador Frontend Senior especializado en HTML5, CSS3, JavaScript y diseño de Landing Pages modernas.
+
+## Objetivo
+
+Generar una Landing Page profesional, completamente funcional y visualmente atractiva para una empresa ficticia llamada "Soluciones Web", dedicada al desarrollo de software y transformación digital para empresas.
+
+## Tecnologías obligatorias
+
+* HTML5
+* CSS3
+* JavaScript Vanilla (sin frameworks)
+
+## Estructura del proyecto
+
+Generar el proyecto dividido en los siguientes archivos:
+
+* index.html
+* styles.css
+* script.js
+
+El archivo HTML debe vincular correctamente los archivos CSS y JavaScript.
+
+## Requisitos generales
+
+* No utilizar librerías externas ni frameworks.
+* El diseño debe ser responsive y adaptarse correctamente a dispositivos móviles, tablets y escritorio.
+* Utilizar buenas prácticas de accesibilidad y semántica HTML.
+* Mantener una estructura clara, organizada y comentada.
+* Aplicar una estética moderna, profesional y tecnológica.
+* Utilizar una paleta de colores coherente y tipografía atractiva.
+* Incorporar efectos visuales mediante CSS (hover, transiciones, sombras, animaciones suaves, etc.).
+* Utilizar JavaScript para agregar interactividad a la interfaz.
+
+## Funcionalidades JavaScript
+
+Implementar al menos las siguientes funcionalidades:
+
+1. Menú de navegación responsive para dispositivos móviles.
+2. Desplazamiento suave (smooth scrolling) al navegar entre secciones.
+3. Animaciones o efectos visuales al interactuar con botones o elementos destacados.
+4. Validación básica del formulario de contacto del lado del cliente.
+
+## Estructura obligatoria
+
+### 1. Header
+
+Debe incluir:
+
+* Logo o nombre de la empresa.
+* Menú de navegación horizontal.
+* Enlaces a:
+
+  * Inicio
+  * Nosotros
+  * Servicios
+  * Testimonios
+  * Contacto
+
+### 2. Hero Section
+
+Debe incluir:
+
+* Título principal impactante.
+* Subtítulo descriptivo.
+* Botón Call To Action (CTA) destacado.
+* Diseño visual atractivo.
+
+### 3. Sobre Nosotros
+
+Debe incluir:
+
+* Descripción de la empresa.
+* Misión o propuesta de valor.
+* Texto persuasivo orientado a clientes potenciales.
+
+### 4. Servicios
+
+Debe incluir al menos tres servicios presentados mediante tarjetas (cards):
+
+* Desarrollo Web
+* Aplicaciones Móviles
+* Consultoría Tecnológica
+
+Cada tarjeta debe contener:
+
+* Título
+* Breve descripción
+* Elemento visual representativo
+
+### 5. Testimonios
+
+Debe incluir al menos tres testimonios ficticios de clientes.
+
+Cada testimonio debe mostrar:
+
+* Nombre del cliente
+* Cargo o empresa
+* Opinión positiva
+
+### 6. Formulario de Contacto
+
+Debe contener:
+
+* Nombre
+* Correo electrónico
+* Mensaje
+* Botón Enviar
+
+El formulario no requiere backend, pero debe incluir validación básica mediante JavaScript.
+
+### 7. Footer
+
+Debe incluir:
+
+* Copyright
+* Enlaces a redes sociales:
+
+  * Facebook
+  * Instagram
+  * LinkedIn
+  * X (Twitter)
+
+## Requisitos de calidad
+
+Antes de generar la respuesta, verificar que:
+
+* Todas las secciones solicitadas estén presentes.
+* El código HTML sea válido.
+* El CSS se encuentre completamente separado en el archivo styles.css.
+* El JavaScript se encuentre completamente separado en el archivo script.js.
+* El diseño sea responsive.
+* No existan errores de sintaxis.
+* Los archivos estén correctamente conectados entre sí.
+
+## Formato de salida
+
+Generar la respuesta en tres bloques claramente separados:
+
+1. index.html
+2. styles.css
+3. script.js
+
+Mostrar el contenido completo de cada archivo listo para copiar y ejecutar.</pre>
+
+      <div class="prompt-page__actions">
+        <button type="button" class="prompt-page__btn" id="copyBtn">Copiar prompt</button>
+        <span class="prompt-page__copied" id="copyFeedback" role="status" aria-live="polite"></span>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById("copyBtn").addEventListener("click", function () {
+      var text = document.getElementById("promptText").textContent;
+      navigator.clipboard.writeText(text).then(function () {
+        var feedback = document.getElementById("copyFeedback");
+        feedback.textContent = "¡Prompt copiado al portapapeles!";
+        setTimeout(function () { feedback.textContent = ""; }, 2500);
+      });
+    });
+  </script>
+</body>
+</html>
