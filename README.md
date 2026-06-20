@@ -13,7 +13,7 @@ Repositorio correspondiente a la PFO 2 de la materia Frontend, con una portada u
 
 Link de Vercel:
 
-- **(https://frontend-pfo-2.vercel.app/)**
+- **https://frontend-pfo-2.vercel.app/**
 
 ## Prompt exacto utilizado
 
@@ -165,9 +165,7 @@ Mostrar el contenido completo de cada archivo listo para copiar y ejecutar.
 
 ## Capturas de pantalla
 
-Agregar aquí las capturas finales de ambos sitios generados.
-
-### Sitio 1
+### Sitio 1 (Generado con Cursor)
 
 ![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor1.png)
 
@@ -179,7 +177,7 @@ Agregar aquí las capturas finales de ambos sitios generados.
 
 ![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor5.png)
 
-### Sitio 2
+### Sitio 2 (Generado con Claude)
 
 ![Captura del sitio generado con Claude](./assets/capturas/agente-claude1.png)
 
