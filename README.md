@@ -1,20 +1,19 @@
 # Prompt Engineering en Agentes de IA
 
-Repositorio correspondiente a la PFO 2 de Frontend, con una portada unificada y dos sitios web generados de forma independiente por distintos agentes de IA.
+Repositorio correspondiente a la PFO 2 de la materia Frontend, con una portada unificada y dos sitios web generados de forma independiente por distintos agentes de IA.
 
 ## Datos del estudiante
 
-- Nombre y apellido: **[Completar]**
+- Nombre y apellido: **Sebastián Ezequiel Matulionis**
 - Carrera: **Tecnicatura en Desarrollo de Software**
-- Materia / Trayecto: **Frontend**
-- Comisión: **[Completar]**
-- Legajo / Matrícula: **[Completar]**
+- Materia: **Desarrollo de Sistemas Web (Frontend)**
+- Comisión: **E**
 
 ## Deploy unificado
 
-Link de Vercel que dirige a la portada con las tres opciones:
+Link de Vercel:
 
-- **[Pegar aquí el enlace unificado de Vercel](https://TU-DEPLOY-UNIFICADO.vercel.app)**
+- **(https://frontend-pfo-2.vercel.app/)**
 
 ## Prompt exacto utilizado
 
@@ -170,15 +169,27 @@ Agregar aquí las capturas finales de ambos sitios generados.
 
 ### Sitio 1
 
-`./assets/capturas/agente-cursor.png`
+![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor1.png)
 
-![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor.png)
+![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor2.png)
+
+![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor4.png)
+
+![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor3.png)
+
+![Captura del sitio generado con Cursor](./assets/capturas/agente-cursor5.png)
 
 ### Sitio 2
 
-`./assets/capturas/agente-claude.png`
+![Captura del sitio generado con Claude](./assets/capturas/agente-claude1.png)
 
-![Captura del sitio generado con Claude](./assets/capturas/agente-claude.png)
+![Captura del sitio generado con Claude](./assets/capturas/agente-claude2.png)
+
+![Captura del sitio generado con Claude](./assets/capturas/agente-claude3.png)
+
+![Captura del sitio generado con Claude](./assets/capturas/agente-claude4.png)
+
+![Captura del sitio generado con Claude](./assets/capturas/agente-claude5.png)
 
 ## Estructura del proyecto
 
@@ -186,9 +197,3 @@ Agregar aquí las capturas finales de ambos sitios generados.
 - `prompt.html`: muestra el prompt utilizado.
 - `agente-cursor/`: sitio generado con Cursor.
 - `agente-claude/`: sitio generado con Claude.
-
-## Observaciones
-
-- Las capturas deben guardarse en `assets/capturas/` con los nombres indicados arriba.
-- El enlace de deploy debe reemplazarse por la URL real de Vercel una vez publicado el proyecto.
-- Los datos del estudiante deben completarse con la información personal correspondiente antes de la entrega final.
